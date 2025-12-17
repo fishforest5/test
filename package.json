@@ -1,0 +1,9 @@
+{
+  "name": "my-app",
+  "bin": "index.js",
+  "scripts": {},
+  "dependencies": {
+    "colorette": "^2.0.20"
+  },
+  "type": "module"
+}
